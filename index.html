@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>K-LOGIC: OMEGA FINAL</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="particles"></div>
+    <div class="bg-grid"></div>
+    <div class="vignette"></div>
+    <div class="scanline"></div>
+
+    <div id="title-screen" class="screen-container">
+        <div class="ai-core-intro">
+            <div class="core-ring"></div>
+            <div class="core-eye"></div>
+        </div>
+        <h1 class="glitch-title" data-text="K-LOGIC">K-LOGIC</h1>
+        <div class="subtitle">SYSTEM READY // FINAL VERSION</div>
+        <div class="menu-buttons">
+            <button id="btn-start" class="menu-btn primary">▶ INITIALIZE</button>
+            <button id="btn-how" class="menu-btn secondary">INSTRUCTIONS</button>
+        </div>
+        <div class="high-score">BEST RUN: <span id="high-score-val" class="neon-cyan">0</span> PTS</div>
+    </div>
+
+    <main id="game-interface" class="game-window hidden">
+        
+        <header class="game-header">
+            <div class="header-left"><span class="brand-small">K-LOGIC // OMEGA</span></div>
+            <div id="progress-map" class="node-map"></div>
+            <div class="header-right"><button id="btn-menu" class="icon-btn">☰</button></div>
+        </header>
+
+        <div class="content-grid">
+            
+            <section class="visual-section">
+                <div class="ai-wrapper">
+                    <div id="ai-core" class="ai-core idle">
+                        <div class="core-inner"></div>
+                        <div class="core-outer"></div>
+                    </div>
+                    <div class="timer-display"><div id="timer-bar" class="timer-fill"></div></div>
+                </div>
+                
+                <div class="svg-container glass-panel">
+                    <div class="topic-label" id="topic-tag">TOPIC</div>
+                    <div id="svg-content" class="svg-content"></div>
+                </div>
+            </section>
+
+            <section class="interaction-section">
+                <div class="stats-row">
+                    <div class="stat-box">INTEGRITY: <div class="hp-track"><div id="hp-fill"></div></div></div>
+                    <div class="stat-box">SCORE: <span id="score" class="neon-gold">0</span></div>
+                </div>
+
+                <div class="question-box">
+                    <p id="question-text">Loading...</p>
+                </div>
+
+                <div class="hacks-row">
+                    <button id="btn-5050" class="hack-btn">⚡ 50/50 REMOVE</button>
+                    <button id="btn-freeze" class="hack-btn">❄ TIME FREEZE</button>
+                </div>
+
+                <div id="options-container" class="options-grid"></div>
+
+                <div id="feedback-overlay" class="feedback-overlay hidden">
+                    <h2 id="feedback-title">CORRECT</h2>
+                    <p id="feedback-text">...</p>
+                    <button id="btn-next" class="next-btn">CONTINUE >></button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <div id="modal-overlay" class="modal-overlay hidden">
+        <div id="pause-modal" class="modal-box hidden">
+            <h2>PAUSED</h2>
+            <button id="btn-resume" class="menu-btn">RESUME</button>
+            <button id="btn-exit" class="menu-btn danger">EXIT</button>
+        </div>
+        <div id="end-modal" class="modal-box hidden">
+            <h1 id="end-title">GAME OVER</h1>
+            <p id="end-msg">...</p>
+            <div class="final-score">SCORE: <span id="final-score">0</span></div>
+            <button id="btn-home" class="menu-btn primary">MAIN MENU</button>
+        </div>
+        <div id="info-modal" class="modal-box hidden">
+            <h2>DIRECTIVES</h2>
+            <ul class="rules-list">
+                <li>Solve logic puzzles before time runs out.</li>
+                <li>Wrong answers damage integrity.</li>
+                <li>Use hacks to survive.</li>
+            </ul>
+            <button id="btn-close-info" class="menu-btn">OK</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

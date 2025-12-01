@@ -1,0 +1,466 @@
+[
+    {
+        "id": 1,
+        "type": "kmap-2",
+        "topic": "Boolean Algebra",
+        "question": "Simplify the K-Map: 1s at indices 2 and 3.",
+        "data": {
+            "vars": ["A", "B"],
+            "ones": [2, 3]
+        },
+        "options": ["A", "B", "A'", "B'"],
+        "correct": 0
+    },
+    {
+        "id": 2,
+        "type": "kmap-2",
+        "topic": "Boolean Algebra",
+        "question": "Simplify: 1s at indices 0 and 2.",
+        "data": {
+            "vars": ["A", "B"],
+            "ones": [0, 2]
+        },
+        "options": ["A", "B'", "A'", "B"],
+        "correct": 1
+    },
+    {
+        "id": 3,
+        "type": "kmap-2",
+        "topic": "Boolean Algebra",
+        "question": "What gate is represented by 1s at 1 and 2?",
+        "data": {
+            "vars": ["A", "B"],
+            "ones": [1, 2]
+        },
+        "options": ["AND", "OR", "XOR", "NAND"],
+        "correct": 2
+    },
+    {
+        "id": 4,
+        "type": "kmap-2",
+        "topic": "Boolean Algebra",
+        "question": "Simplify: 1s at 0, 1, 2, 3.",
+        "data": {
+            "vars": ["A", "B"],
+            "ones": [0, 1, 2, 3]
+        },
+        "options": ["0", "1", "A", "AB"],
+        "correct": 1
+    },
+    {
+        "id": 5,
+        "type": "kmap-3",
+        "topic": "K-Map (3-Var)",
+        "question": "Group the 1s at 0, 1, 4, 5. What is the term?",
+        "data": {
+            "vars": ["A", "BC"],
+            "ones": [0, 1, 4, 5]
+        },
+        "options": ["B'", "C'", "A", "BC"],
+        "correct": 0
+    },
+    {
+        "id": 6,
+        "type": "kmap-3",
+        "topic": "K-Map (3-Var)",
+        "question": "Identify the term for grouping indices 0 and 1.",
+        "data": {
+            "vars": ["A", "BC"],
+            "ones": [0, 1]
+        },
+        "options": ["A'B'", "A'C", "BC", "A"],
+        "correct": 0
+    },
+    {
+        "id": 7,
+        "type": "kmap-3",
+        "topic": "K-Map (3-Var)",
+        "question": "Which indices form the term AC?",
+        "data": {
+            "vars": ["A", "BC"],
+            "ones": [5, 7]
+        },
+        "options": ["5, 7", "1, 3", "4, 6", "0, 2"],
+        "correct": 0
+    },
+    {
+        "id": 8,
+        "type": "kmap-3",
+        "topic": "K-Map (3-Var)",
+        "question": "Group indices 0, 2, 4, 6. (Corners/Columns)",
+        "data": {
+            "vars": ["A", "BC"],
+            "ones": [0, 2, 4, 6]
+        },
+        "options": ["C'", "B", "A'", "C"],
+        "correct": 0
+    },
+    {
+        "id": 9,
+        "type": "kmap-3",
+        "topic": "K-Map (3-Var)",
+        "question": "What is the Gray Code sequence for the columns?",
+        "data": {
+            "vars": ["A", "BC"],
+            "ones": []
+        },
+        "options": ["00, 01, 10, 11", "00, 01, 11, 10", "00, 10, 11, 01", "01, 00, 10, 11"],
+        "correct": 1
+    },
+    {
+        "id": 10,
+        "type": "kmap-2",
+        "topic": "Boolean Algebra",
+        "question": "Simplify: 1s at 0 and 1.",
+        "data": {
+            "vars": ["A", "B"],
+            "ones": [0, 1]
+        },
+        "options": ["A'", "B", "A", "B'"],
+        "correct": 0
+    },
+    {
+        "id": 11,
+        "type": "tree",
+        "topic": "Binary Trees",
+        "question": "PRE-ORDER Traversal (Root, Left, Right).",
+        "data": {
+            "structure": {
+                "id": "1",
+                "left": {
+                    "id": "2"
+                },
+                "right": {
+                    "id": "3"
+                }
+            }
+        },
+        "options": ["1-2-3", "2-1-3", "2-3-1", "3-2-1"],
+        "correct": 0
+    },
+    {
+        "id": 12,
+        "type": "tree",
+        "topic": "Binary Trees",
+        "question": "IN-ORDER Traversal (Left, Root, Right).",
+        "data": {
+            "structure": {
+                "id": "A",
+                "left": {
+                    "id": "B"
+                },
+                "right": {
+                    "id": "C"
+                }
+            }
+        },
+        "options": ["B-A-C", "A-B-C", "B-C-A", "C-B-A"],
+        "correct": 0
+    },
+    {
+        "id": 13,
+        "type": "tree",
+        "topic": "Binary Trees",
+        "question": "POST-ORDER Traversal (Left, Right, Root).",
+        "data": {
+            "structure": {
+                "id": "+",
+                "left": {
+                    "id": "A"
+                },
+                "right": {
+                    "id": "B"
+                }
+            }
+        },
+        "options": ["A B +", "+ A B", "A + B", "B A +"],
+        "correct": 0
+    },
+    {
+        "id": 14,
+        "type": "tree",
+        "topic": "Binary Trees",
+        "question": "How many Leaf nodes are in this tree?",
+        "data": {
+            "structure": {
+                "id": "R",
+                "left": {
+                    "id": "A",
+                    "left": {
+                        "id": "X"
+                    }
+                },
+                "right": {
+                    "id": "B"
+                }
+            }
+        },
+        "options": ["1", "2", "3", "4"],
+        "correct": 1
+    },
+    {
+        "id": 15,
+        "type": "tree",
+        "topic": "Binary Trees",
+        "question": "What is the Height of this tree? (Root is level 0)",
+        "data": {
+            "structure": {
+                "id": "A",
+                "left": {
+                    "id": "B",
+                    "left": {
+                        "id": "C"
+                    }
+                },
+                "right": {
+                    "id": "D"
+                }
+            }
+        },
+        "options": ["1", "2", "3", "0"],
+        "correct": 1
+    },
+    {
+        "id": 16,
+        "type": "tree",
+        "topic": "Binary Trees",
+        "question": "Identify the Root node.",
+        "data": {
+            "structure": {
+                "id": "Start",
+                "left": {
+                    "id": "L"
+                },
+                "right": {
+                    "id": "R"
+                }
+            }
+        },
+        "options": ["L", "R", "Start", "None"],
+        "correct": 2
+    },
+    {
+        "id": 17,
+        "type": "tree",
+        "topic": "Binary Trees",
+        "question": "Which node is the parent of D?",
+        "data": {
+            "structure": {
+                "id": "A",
+                "left": {
+                    "id": "B",
+                    "left": {
+                        "id": "D"
+                    }
+                },
+                "right": {
+                    "id": "C"
+                }
+            }
+        },
+        "options": ["A", "B", "C", "D"],
+        "correct": 1
+    },
+    {
+        "id": 18,
+        "type": "tree",
+        "topic": "Binary Trees",
+        "question": "Is this a Full Binary Tree?",
+        "data": {
+            "structure": {
+                "id": "A",
+                "left": {
+                    "id": "B"
+                },
+                "right": {
+                    "id": "C"
+                }
+            }
+        },
+        "options": ["Yes", "No"],
+        "correct": 0
+    },
+    {
+        "id": 19,
+        "type": "tree",
+        "topic": "Binary Trees",
+        "question": "What is the right child of A?",
+        "data": {
+            "structure": {
+                "id": "A",
+                "left": {
+                    "id": "B"
+                },
+                "right": {
+                    "id": "C",
+                    "left": {
+                        "id": "D"
+                    }
+                }
+            }
+        },
+        "options": ["B", "C", "D", "A"],
+        "correct": 1
+    },
+    {
+        "id": 20,
+        "type": "tree",
+        "topic": "Binary Trees",
+        "question": "In-Order of: Left=1, Root=+, Right=2",
+        "data": {
+            "structure": {
+                "id": "+",
+                "left": {
+                    "id": "1"
+                },
+                "right": {
+                    "id": "2"
+                }
+            }
+        },
+        "options": ["1 + 2", "+ 1 2", "1 2 +", "2 + 1"],
+        "correct": 0
+    },
+    {
+        "id": 21,
+        "type": "matrix",
+        "topic": "Matrices",
+        "question": "Identify the Adjacency Matrix for A-B.",
+        "data": {
+            "nodes": ["A", "B"],
+            "edges": [
+                [0, 1]
+            ]
+        },
+        "options": ["[[0,1],[1,0]]", "[[1,0],[0,1]]", "[[0,0],[1,1]]", "[[1,1],[0,0]]"],
+        "correct": 0
+    },
+    {
+        "id": 22,
+        "type": "matrix",
+        "topic": "Matrices",
+        "question": "What is the degree of Node 2?",
+        "data": {
+            "nodes": ["1", "2", "3"],
+            "edges": [
+                [1, 0],
+                [1, 2]
+            ]
+        },
+        "options": ["1", "2", "3", "0"],
+        "correct": 1
+    },
+    {
+        "id": 23,
+        "type": "matrix",
+        "topic": "Matrices",
+        "question": "Is this graph connected?",
+        "data": {
+            "nodes": ["A", "B", "C"],
+            "edges": [
+                [0, 1]
+            ]
+        },
+        "options": ["Yes", "No", "Maybe", "Directed"],
+        "correct": 1
+    },
+    {
+        "id": 24,
+        "type": "matrix",
+        "topic": "Matrices",
+        "question": "How many edges are in a Complete Graph K3?",
+        "data": {
+            "nodes": ["1", "2", "3"],
+            "edges": [
+                [0, 1],
+                [1, 2],
+                [2, 0]
+            ]
+        },
+        "options": ["2", "3", "4", "6"],
+        "correct": 1
+    },
+    {
+        "id": 25,
+        "type": "matrix",
+        "topic": "Matrices",
+        "question": "What does a '1' on the diagonal (i,i) mean?",
+        "data": {
+            "nodes": ["A"],
+            "edges": [
+                [0, 0]
+            ]
+        },
+        "options": ["Loop", "Bridge", "Leaf", "Path"],
+        "correct": 0
+    },
+    {
+        "id": 26,
+        "type": "matrix",
+        "topic": "Matrices",
+        "question": "Graph type where edges have direction.",
+        "data": {
+            "nodes": ["A", "B"],
+            "edges": []
+        },
+        "options": ["Undirected", "Directed", "Weighted", "Tree"],
+        "correct": 1
+    },
+    {
+        "id": 27,
+        "type": "matrix",
+        "topic": "Matrices",
+        "question": "Adjacency Matrix size for a graph with n vertices.",
+        "data": {
+            "nodes": ["1", "2", "3"],
+            "edges": []
+        },
+        "options": ["n x n", "n x 2", "2 x n", "n - 1"],
+        "correct": 0
+    },
+    {
+        "id": 28,
+        "type": "matrix",
+        "topic": "Matrices",
+        "question": "Path visiting every vertex exactly once.",
+        "data": {
+            "nodes": ["A", "B"],
+            "edges": [
+                [0, 1]
+            ]
+        },
+        "options": ["Euler Path", "Hamiltonian Path", "Tree Path", "Loop"],
+        "correct": 1
+    },
+    {
+        "id": 29,
+        "type": "kmap-2",
+        "topic": "Boolean Algebra",
+        "question": "Logic for A AND B.",
+        "data": {
+            "vars": ["A", "B"],
+            "ones": [3]
+        },
+        "options": ["Sum of Minterms(3)", "Sum of Minterms(0)", "Maxterm(3)", "None"],
+        "correct": 0
+    },
+    {
+        "id": 30,
+        "type": "tree",
+        "topic": "Binary Trees",
+        "question": "Max nodes in binary tree of height 2.",
+        "data": {
+            "structure": {
+                "id": "A",
+                "left": {
+                    "id": "B"
+                },
+                "right": {
+                    "id": "C"
+                }
+            }
+        },
+        "options": ["3", "7", "5", "4"],
+        "correct": 1
+    }
+]
